@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ryan Glover — Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #0d0d0d;
+      color: #f2f2f2;
+    }
+    .hero {
+      background: linear-gradient(135deg, #000000 20%, #4b0082 80%);
+      padding: 120px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+    .tag {
+      font-size: 1.2rem;
+      color: #d8b4ff;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #8a2be2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 30px;
+      margin-top: 40px;
+      border-left: 4px solid #8a2be2;
+      border-radius: 4px;
+    }
+    h2 {
+      color: #d8b4ff;
+      font-size: 1.8rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #111;
+      padding: 20px;
+      border-radius: 4px;
+      border: 1px solid #2b2b2b;
+    }
+    .project h3 {
+      color: #c084fc;
+    }
+    .site-footer {
+      text-align: center;
+      padding: 40px 0;
+      color: #888;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Ryan Glover</h1>
+    <p class="tag">Fashion Film • Creative Direction • Cinematic Storytelling</p>
+    <a class="cta" href="#work">Enter Portfolio</a>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>I’m Ryan Glover — a filmmaker shaped by color, rhythm, and the electric tension between fashion and cinema. My work drifts through runways, neon-lit nights, and textured studio worlds, capturing the pulse beneath the surface.</p>
+      <p>I collaborate with designers, stylists, and production creatives to craft visual stories that merge editorial fantasy with documentary intimacy.</p>
+      <p><strong>Focus:</strong> Cinematography · Creative Direction · Set Photography · Visual Editing · Lighting</p>
+    </section>
+
+    <section id="work" class="card">
+      <h2>Selected Work</h2>
+      <div class="grid">
+
+        <article class="project">
+          <h3>Behind the Velvet Line</h3>
+          <p>Backstage documentary — Camera — Feb 2024</p>
+        </article>
+
+        <article class="project">
+          <h3>Threads of Motion</h3>
+          <p>Designer profile — Director — Nov 2023</p>
+        </article>
+
+        <article class="project">
+          <h3>Midnight Runway</h3>
+          <p>Editorial short — Cinematographer — Aug 2023</p>
+        </article>
+
+        <article class="project">
+          <h3>Studio/Street</h3>
+          <p>Hybrid lookbook — Editor — May 2023</p>
+        </article>
+
+        <article class="project">
+          <h3>Pulse: The Movement Issue</h3>
+          <p>Fashion film — DP — Jan 2023</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: ryan.glover@example.com</p>
+      <p>Instagram: @ryangloverfilms</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Ryan Glover</p>
+  </footer>
+
+<script>
+document.getElementById('year').innerText = new Date().getFullYear();
+</script>
+
+</body>
+</html>
